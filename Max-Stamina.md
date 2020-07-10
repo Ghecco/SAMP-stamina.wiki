@@ -1,4 +1,8 @@
-**Note:** _The player's current stamina depends on his maximum stamina._
+**Note:** 
+
+_The player's current stamina depends on his maximum stamina._
+
+_With these functions, if the current stamina is greater than the maximum stamina, it will be set as the latter._
 
 GetPlayerMaxStamina(playerid)
 ------------ 
