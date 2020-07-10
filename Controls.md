@@ -1,4 +1,4 @@
-Controls
+
 IsPlayerRunning(playerid)
 ------------ 
 - Check if the player is running, `true` if he runs, else `false`.
