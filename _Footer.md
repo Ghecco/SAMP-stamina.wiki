@@ -1,0 +1,1 @@
+IsPlayerRunning(playerid)
